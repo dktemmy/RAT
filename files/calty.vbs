@@ -1,0 +1,7 @@
+Set ws = CreateObject("WScript.Shell")
+    wscript.Sleep(1000)
+    ws.sendkeys ("%y")
+    wscript.Sleep(500)
+    ws.sendkeys ("%y")
+    wscript.Sleep(500)
+    ws.sendkeys ("{ENTER}")
