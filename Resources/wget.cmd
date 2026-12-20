@@ -1,4 +1,4 @@
-@echo off
+@echo off 
 
 IF "%PROCESSOR_ARCHITECTURE%" EQU "amd64" (
    >nul 2>&1 "%SYSTEMROOT%\SysWOW64\cacls.exe"
